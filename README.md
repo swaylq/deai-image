@@ -234,5 +234,5 @@ MIT License (for educational and research purposes)
 ---
 
 **Version:** 1.0.0  
-**Author:** voidborne-d  
+**Author:** swaylq  
 **Last Updated:** 2026-02-23

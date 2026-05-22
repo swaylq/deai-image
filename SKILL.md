@@ -422,5 +422,5 @@ Improvements welcome! Focus areas:
 
 **Version:** 1.0.0  
 **License:** MIT (for educational/research use)  
-**Maintainer:** voidborne-d  
+**Maintainer:** swaylq  
 **Last Updated:** 2026-02-23

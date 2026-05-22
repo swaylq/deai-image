@@ -4,7 +4,7 @@
 
 **Date:** 2026-02-23  
 **Version:** 1.0.0  
-**Author:** voidborne-d  
+**Author:** swaylq  
 
 ---
 
@@ -33,7 +33,7 @@ skills/deai-image/
 ## 🔗 Published Links
 
 ### GitHub Repository
-**URL:** https://github.com/voidborne-d/deai-image  
+**URL:** https://github.com/swaylq/deai-image  
 **Status:** ✅ Public, main branch pushed  
 **Commit:** `ada55a4` (2 commits)
 
@@ -250,8 +250,8 @@ bash scripts/deai.sh input.png output.jpg heavy
 
 ## 📞 Support & Contribution
 
-**Issues:** https://github.com/voidborne-d/deai-image/issues  
-**Author:** voidborne-d  
+**Issues:** https://github.com/swaylq/deai-image/issues  
+**Author:** swaylq  
 **License:** MIT (educational/research)
 
 ### Contribution Areas
@@ -267,7 +267,7 @@ bash scripts/deai.sh input.png output.jpg heavy
 
 | Component | Status | Link/Detail |
 |-----------|--------|-------------|
-| GitHub Repo | ✅ Published | https://github.com/voidborne-d/deai-image |
+| GitHub Repo | ✅ Published | https://github.com/swaylq/deai-image |
 | ClawHub | ✅ Published | `clawhub install deai-image` |
 | SkillHub | ✅ Submitted | Issue #5 |
 | Documentation | ✅ Complete | SKILL.md + README.md |
